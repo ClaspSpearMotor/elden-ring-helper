@@ -1,0 +1,16 @@
+elden-ring
+elden-ring-windows
+elden-ring-offline
+elden-ring-tool
+elden-ring-save-editor
+elden-ring-config-editor
+elden-ring-profile-manager
+elden-ring-helper
+elden-ring-helper-windows
+elden-ring-helper-offline-windows
+elden-ring-saved-profiles
+elden-ring-quick-restore
+elden-ring-comparison-view
+elden-ring-backup-list
+elden-ring-search-filter
+elden-ring-export-list

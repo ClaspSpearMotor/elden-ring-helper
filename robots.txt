@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://claspspearmotor.github.io/elden-ring-helper/sitemap.xml
